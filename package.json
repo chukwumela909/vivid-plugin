@@ -1,0 +1,16 @@
+{
+  "name": "vivid-voice-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=packages/vivid-voice",
+    "dev": "npm run dev --workspace=apps/demo",
+    "test": "npm run test --workspace=packages/vivid-voice"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
